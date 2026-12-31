@@ -2,6 +2,8 @@
 
 This is the codebase for the paper: TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling [[Paper]](https://arxiv.org/abs/2402.02475) [[Slides]](https://cloud.tsinghua.edu.cn/f/99ab4b2aec8b4614b7b4/)
 
+:triangular_flag_on_post:**Erratum** (2026.12) With recent advances in the reviewing capabilities of LLMs, we identified several averaging and transcription errors that had previously gone unnoticed in TimeSiam. We note them here: we corrected errors in the reported averages of several compared baselines in Tables 2 and 3 and the corresponding appendix tables, including LaST’s average MSE on ETTh1 (0.479 → 0.469), Ti-MAE’s average MSE/MAE on ETTh2 (0.374/0.403 → 0.372/0.401), and TS2Vec’s on Electricity (0.257/0.339 → 0.217/0.306). We also corrected several transcription errors in the forecasting and classification results. Additionally, we identified misaligned and duplicated entries in the detailed forecasting results for Traffic, ETTm1, and Exchange in Tables 14, 16, and 17. The revisions to these entries concern only the results at individual prediction lengths, leaving the originally reported averages unchanged. These corrections do not affect the main conclusions of the paper. We sincerely apologize for these errors and any impact they may have had on subsequent research that relied on our reported results.
+
 ## Introduction
 
 TimeSiam pre-trains Siamese encoders to capture temporal correlations between past and current subseries. It benefits from diverse masking augmented subseries and learns time-dependent representations through past-to-current reconstruction. Lineage embeddings are introduced to further foster the learning of diverse temporal correlations.
